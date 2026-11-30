@@ -2,8 +2,20 @@
 
 Análisis de datos para aprender
 
-# ¡Hola! Soy [Francisco Aránega] 👋
+# ¡Hola! Soy Francisco Aránega 👋
 
-Soy desarrollador web y actualmente estoy especializándome en Análisis de Datos / Data Science.
-En este repositorio iré subiendo mis proyectos prácticos, ejercicios de limpieza de datos, consultas SQL y visualizaciones.
-Mi objetivo es documentar mi evolución técnica paso a paso aplicando buenas prácticas de desarrollo.
+# Prácticas de Análisis de Datos
+
+Desarrollador web en formación orientando mi carrera al análisis de datos.
+
+## Proyectos
+
+| Proyecto                                       | Herramientas | Estado    |
+| :--------------------------------------------- | :----------- | :-------- |
+| Ventas financieras 2026 (limpieza y dashboard) | Excel        | En curso  |
+| Consultas de negocio                           | SQL          | Pendiente |
+| Dashboard financiero                           | Power BI     | Pendiente |
+
+## Contacto
+
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/francisco-ar%C3%A1nega-s%C3%A1nchez-00b823452/)
